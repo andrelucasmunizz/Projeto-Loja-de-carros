@@ -1,0 +1,117 @@
+.container-pesquisa {
+    position: relative;
+    max-width: 1008px;
+    padding: 0px 6px;
+    margin: 0px auto;
+}
+
+.conteudo-pesquisa {
+    box-shadow: rgb(0 0 0 / 47%) -1px 11px 20px 6px;
+    padding: 24px 32px;
+    border-radius: 8px;
+    background: white;
+}
+
+.menu-pesquisa {
+    padding-bottom: 16px;
+    display: flex;
+    gap: 32px;
+}
+
+.menu-item h1, h2 {
+    font: inherit;
+    margin-bottom: 0px;
+}
+
+.menu-item {
+    border-bottom: 3px solid transparent;
+    text-decoration: none;
+    line-height: 24px;
+    padding: 6px 0px;
+    transition: all 0.25s ease;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgb(174, 174, 186);
+}
+
+.menu-item:hover {
+    cursor: pointer;
+    color: rgb(46, 45, 55);
+}
+
+/* Estilo para o item ativo */
+.menu-item.actived {
+    color: rgb(46, 45, 55);
+    border-color: rgb(225, 17, 56);
+}
+
+.menu-item.actived:hover {
+    border-color: rgb(225, 17, 56); /* A linha permanece a mesma ao passar o mouse */
+    color: rgb(5, 5, 5); /* Cor ao passar o mouse no item ativo */
+}
+
+/* Estilo para os links de menu (sem a alteração da cor de fundo) */
+.menu-item-link {
+    border-bottom: 3px solid transparent;
+    text-decoration: none;
+    line-height: 24px;
+    padding: 6px 0px;
+    transition: 0.25s;
+    font-weight: 700;
+    font-size: 16px;
+    color: rgb(117, 116, 129);
+}
+
+/* Estilo de hover para os links */
+.menu-item-link:hover {
+    cursor: pointer;
+    color: rgb(46, 45, 55);
+}
+
+.barra-pesquisa{
+    display: flex;
+    gap: 32px;
+}
+
+.input-pesquisa{
+    border: 2px solid rgb(236, 237, 242);
+    position: relative;
+    border-radius: 8px;
+    display: flex;
+    height: 56px;
+    -webkit-box-flex: 1;
+    flex-grow: 1;
+    width: 100%;
+}
+
+#input-pesquisa{
+    background-image: url("../img/utilitarios/search.svg");
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: 1.3em;
+    padding: 0 2em;
+}
+
+.button-pesquisa{
+    background-color: #930000;
+    color: rgb(255, 255, 255);
+    text-transform: uppercase;
+    text-decoration: none;
+    -webkit-box-pack: center;
+    justify-content: center;
+    -webkit-box-align: center;
+    align-items: center;
+    border-radius: 8px;
+    line-height: 24px;
+    transition: all 0.25s ease 0s;
+    font-weight: 600;
+    font-size: 16px;
+    display: flex;
+    width: 280px;
+    height: 56px;
+}
+
+.button-pesquisa:hover{
+    background-color: #e40000;
+    transform: scale(1.05);
+}

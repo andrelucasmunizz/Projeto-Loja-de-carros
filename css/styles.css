@@ -1,0 +1,31 @@
+@import url('base.css');
+@import url('nav.css');
+@import url('search.css');
+@import url('destaques.css');
+@import url('classes.css');
+@import url('swiper.css');
+@import url('footer.css');
+@import url('logado.css');
+@import url('anuncios.css');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --branco: #ffffff;
+    --preto: #000000;
+    --background-color: rgb(90deg, rgba(0,0,0,1) 10%, rgba(255,0,0,1) 50%, rgba(0,0,0,1) 90%);;
+    --main-color: #ff0000;
+    --swiper-navigation-size: 30px !important;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(90deg, rgba(0,0,0,1) 10%, rgb(192, 0, 0) 50%, rgba(0,0,0,1) 90%);
+}
+
+

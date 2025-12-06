@@ -1,0 +1,87 @@
+.conteudo-footer {
+    display: flex;
+    justify-content: center;
+    padding-top: 100px;
+}
+
+.conteudo-footer-nav {
+    display: flex;
+    max-width: 1200px;
+    padding: 2.5rem;
+    padding: 25px;
+}
+
+.footer-box {
+    flex-basis: 0px;
+    flex-grow: 1;
+    padding-left: 85px;
+}
+
+.box-content {
+    border-width: 0;
+}
+
+.box-title {
+    cursor: default;
+    padding: 0;
+}
+
+.box-title p {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: white;
+}
+
+.box-ul {
+    background-color: inherit;
+    overflow: visible;
+    transition-property: none;
+    list-style: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+.box-li {
+    margin-top: 1rem;
+    padding: 0;
+    user-select: none;
+}
+
+.box-link {
+    padding: 0;
+    text-decoration: none;
+    cursor: pointer;
+    color: inherit;
+    display: block;
+}
+
+.box-link-title {
+    line-height: 1.5;
+    color: #ffffff;
+    font-weight: inherit;
+}
+
+.footer-image {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    height: 90px;
+    justify-content: center;
+    padding: 25px;
+}
+
+.footer-direitos {
+    background: linear-gradient(90deg, rgba(0, 0, 0, 1) 10%, rgb(192, 0, 0) 50%, rgba(0, 0, 0, 1) 90%);
+    color: #ffffff;
+    display: flex;
+    border-top: 1px solid #c2c2c23f;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: .75rem;
+    margin: 0;
+    align-items: center;
+    justify-content: center;
+    line-height: 1rem;
+    padding: 1rem .5rem;
+    text-align: center;
+}

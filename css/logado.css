@@ -1,0 +1,38 @@
+.dashboard-tab{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-right: 96px;
+    padding-left: 48px;
+    border-left: 1px solid #c2c2c23f
+}
+
+.dashboard-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    outline-style: none;
+    text-decoration: none;
+    padding: 0 25px 0 0;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.dashboard-button:hover{
+    transform: scale(1.10);
+}
+
+.dashboard-button a{
+    text-align: center;
+}
+
+.dashboard-button p{
+    margin: 0;
+    padding-left: 4px;
+    padding-top: 1px;
+    font-size: 1.20rem;
+    font-weight: 450;
+}
+
+

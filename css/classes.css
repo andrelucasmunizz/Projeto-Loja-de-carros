@@ -1,0 +1,75 @@
+/* Centraliza o contêiner na tela */
+.classes {
+    background-color: #0000006c;
+    display: flex;
+    flex-direction: column; /* Organiza título e carrossel em uma coluna */
+    justify-content: center;
+    width: 1500px; /* Definindo a largura do contêiner geral */
+    margin: auto; /* Centraliza o contêiner horizontalmente */
+    margin-top: 100px; /* Espaço acima do título */
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #3b3b3b; 
+}
+
+/* Estilização do título */
+.classes h2 {
+    padding-left: 15px;
+    display: flex;
+    text-align: left; /* Alinha o título à esquerda */
+    margin: 0px 0px 16px;
+    max-width: 100px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.2;
+    color: rgb(255, 255, 255);
+}
+
+/* Estilo do contêiner do carrossel */
+.carousel-container {
+    display: flex;
+    justify-content: flex-start; /* Garante que o carrossel também comece da esquerda */
+    align-items: center;
+    position: relative;
+    max-width: 1500px;
+    width: 100%; /* Garante que o carrossel ocupe toda a largura disponível */
+}
+
+/* O carrossel que contém os slides */
+.carousel {
+    display: flex;
+    gap: 22px;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden; /* Esconde os cards fora da área visível */
+    width: 1500px; /* Largura do carrossel */
+    height: 250px; /* Altura do carrossel */
+    position: relative;
+
+}
+
+/* Estilização dos slides (cards) */
+.carousel-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 8px; /* Arredondamento dos cantos dos cards */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    height: 90%;
+    opacity: 0.97;
+    text-align: center;
+    font-size: 22px;
+    color: #333;
+    padding: 20px;
+    min-width: 180px; /* Largura de cada card */
+    transition: transform 0.3s ease-in-out; /* Transição suave ao trocar de slides */
+}
+
+
+.carousel-slide:hover {
+    opacity: 1;
+    transform: scale(1.05); /* Aumenta ligeiramente o tamanho do botão */
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}

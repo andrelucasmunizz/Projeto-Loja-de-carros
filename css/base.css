@@ -1,0 +1,50 @@
+.home-banner {
+    background: linear-gradient(90deg, rgba(0,0,0,1) 10%, rgb(192, 0, 0) 50%, rgba(0,0,0,1) 90%);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: column;
+    position: relative; /* Necessário para o posicionamento absoluto da imagem */
+    overflow: hidden; /* Garante que qualquer conteúdo extra seja ocultado */
+}
+
+.home-banner h1{
+    padding-top: 180px;
+    padding-left: 295px;
+    display: flex;
+    font-weight: 700;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.home-banner span{
+    padding-top: 90px;
+    padding-left: 295px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.home-banner img {
+    filter: opacity(86%);
+    width: 48%;  /* Ajusta a largura da imagem conforme necessário */
+    padding-bottom: 30px;
+    height: auto; /* Mantém a proporção da imagem */
+    transform: translateY(-50%) scaleX(-1); /* Centraliza verticalmente e inverte horizontalmente */
+    position: absolute;
+    right: 0px; /* Empurra a imagem mais para a direita */
+    top: 50%; /* Centraliza verticalmente */
+}
+
+@media screen and (max-width: 900px) {
+    .home-banner{
+        display: none;
+    }
+}
