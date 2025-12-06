@@ -98,38 +98,95 @@ Senha: ********
 
 ```
 /
-├── admin-pages/
-│   ├── usersBD.php
+├── ClsLojaCarros.php
+├── Database.sql
+├── admin-pages
 │   ├── carsDB.php
-│   └── profileAdmin.php
-├── css/
-├── js/
-├── img/
+│   ├── profileAdmin.php
+│   └── usersBD.php
+├── ajuda.php
+├── anuncios.php
+├── atualizarPerfil.php
+├── background.png
+├── bikesell.php
+├── cadastroUsuario.php
+├── carros.php
+├── carsell.php
+├── conexao.php
+├── controle.php
+├── css
+│   ├── anuncios.css
+│   ├── base.css
+│   ├── classes.css
+│   ├── dashboard.css
+│   ├── destaques.css
+│   ├── footer.css
+│   ├── logado.css
+│   ├── nav.css
+│   ├── search.css
+│   ├── styles.css
+│   ├── swiper.css
+│   └── teste.css
+├── dashboard.php
+├── dashboardAdmin.php
+├── favoritos.php
+├── img
+│   ├── banner
+│   │   ├── Revuelto.png
+│   │   └── banner.png
+│   ├── banner.png
+│   ├── car-sales.png
+│   ├── carros
+│   │   ├── Revuelto-removebg-preview.png
+│   │   ├── Revuelto.png
+│   │   ├── bmw.png
+│   │   ├── chevrolet.png
+│   │   ├── classes
+│   │   │   ├── Esportivos.png
+│   │   │   ├── Picapes.png
+│   │   │   ├── SUVs.png
+│   │   │   ├── Wagons.png
+│   │   │   ├── hatches.png
+│   │   │   └── sedas.png
+│   │   ├── ford.png
+│   │   ├── honda.png
+│   │   ├── marcas
+│   │   │   ├── bmw.png
+│   │   │   ├── chevrolet.png
+│   │   │   ├── ford.png
+│   │   │   ├── honda.png
+│   │   │   ├── nissan.png
+│   │   │   └── volkswagen.png
+│   │   ├── nissan.png
+│   │   └── volkswagen.png
+│   ├── fav.svg
+│   ├── logo.png
+│   ├── menu_mobile_close.svg
+│   ├── menu_mobile_open.svg
+│   ├── search.svg
+│   ├── sedan.png
+│   └── utilitarios
+│       ├── fav.svg
+│       ├── favlogado.svg
+│       ├── logo.png
+│       ├── menu_mobile_close.svg
+│       ├── menu_mobile_open.svg
+│       └── search.svg
 ├── index.php
 ├── indexLogado.php
-├── profile.php
-├── anuncios.php
-├── carros.php
+├── js
+│   ├── anuncios.js
+│   ├── dashboard.js
+│   ├── script.js
+│   └── user-acess.js
+├── login.php
+├── logout.php
 ├── motos.php
-├── carsell.php
-├── bikesell.php
-├── ajuda.php
-├── cadastroUsuario.php
-├── atualizarPerfil.php
-├── ClsLojaCarros.php
-├── conexao.php
-├── Database.sql
-└── dashboard.php
+├── profile.php
+├── profileAdmin.php
+└── teste.php
 ```
 Consulte cada arquivo para recursos e rotas específicos.
-
----
-
-## 📚 Onde obter ajuda / Documentação
-
-- Arquivo de suporte: [`ajuda.php`](ajuda.php)
-- Documentação extra (quando existir) será adicionada na pasta `/docs` ou Wiki.
-- Sugestões ou problemas? Abra uma *issue* ou solicite via e-mail do mantenedor.
 
 ---
 
