@@ -4,7 +4,7 @@
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 <!-- Optionally connect build status if CI available -->
 
-## 🚗 O que é o Speedway?
+## 🚗 O que é a Speedway?
 
 **Speedway** é uma plataforma web para compra, venda e gerenciamento de anúncios de carros e motos. Feito em PHP com MySQL, Bootstrap e CSS customizado, oferece uma experiência amigável para usuários finais e administradores gerenciarem veículos, perfis e favoritos.
 
